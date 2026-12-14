@@ -1,6 +1,6 @@
 # Sensor de movimiento Elite-i v2. Manual de instalación
 
-Texto en español del manual de Gaviota (GAVIOTA, 07-18), sacado de `raw/gvt/motores_y_automatismos/elite/manuales/Manual Sensor Movimiento Elite-i V2 - ES_GB_FR_IT_DE.pdf`. Entre paréntesis, la página del PDF. Modelo: `sensor_movimiento_elite_i`.
+Texto en español del manual de Gaviota (GAVIOTA, 07-18), sacado de `raw/gvt/motores_y_automatismos/elite/manuales/Manual Sensor Movimiento Elite-i V2 - ES_GB_FR_IT_DE.pdf`. Entre paréntesis, la página del PDF. Modelo: `sensor_movimiento_elite_i_v2`.
 
 ## Advertencias de seguridad (p. 3)
 
@@ -8,7 +8,14 @@ Leer las instrucciones antes de usar el producto y conservarlas. No respetar las
 
 ## 01 Descripción del producto (p. 4)
 
-El sensor se instala en la barra de carga, capta la vibración que produce el viento y, cuando supera la intensidad fijada, manda al motor la orden de recogida.
+El sensor se instala en la barra de carga, en su interior (usuario, 2026-12-14), capta la vibración que produce el viento y, cuando supera la intensidad fijada, manda al motor la orden de recogida.
+
+**Atención (dibujos de la p. 4):**
+
+- no exponerlo a la lluvia;
+- no mojarlo con agua del grifo;
+- no golpearlo;
+- no taladrarlo.
 
 ## 02 Características técnicas (p. 5)
 
@@ -24,13 +31,13 @@ Emisor 1 canal Elite-i, emisor 15 canales Elite-i, emisor pared 1 canal Elite-i 
 
 ## 04 Funcionamiento (p. 7)
 
-Tiene 6 niveles de sensibilidad. Cuando se supera la intensidad fijada, manda la orden de recogida. Cada nivel más lo hace más resistente al movimiento: tarda más en mandar la señal.
+Tiene 7 niveles de sensibilidad, del 0 al 6, y en el 0 el sensor no actúa (usuario, 2026-12-14; el manual dice «6 niveles» en la p. 7 y «0-6» en la p. 9). Cuando se supera la intensidad fijada, manda la orden de recogida. Cada nivel más lo hace más resistente al movimiento: tarda más en mandar la señal.
 
 **Atención:** la carcasa tiene que estar montada sobre el soporte para que el sensor detecte el movimiento.
 
 ## Procedimientos
 
-Cómo responde el equipo: un **movimiento** es un pequeño giro de subida y bajada del motor; un **pitido** es la señal sonora. «P2» es el botón de la parte trasera del emisor.
+Cómo responde el equipo: un **movimiento** es un pequeño giro de subida y bajada del motor; un **pitido** es la señal sonora. «P2» es el botón de la parte trasera del emisor y, en el sensor, el de su placa (con la carcasa abierta).
 
 ### 05 Programar el sensor en el motor (p. 8)
 
@@ -44,10 +51,14 @@ Condición previa: Motor con un emisor programado.
 
 Condición previa: Menos de 10 s entre pasos; si no, sale solo.
 
-1. (sensor) Mirar el nivel actual: **Los leds muestran el nivel**.
-2. (sensor) Pulsar «Subida» (UP) hasta el nivel deseado (0-6): **Los leds muestran el nivel elegido**.
-3. (sensor) Mantener «P2» 5 s: **3 pitidos**.
-4. (sensor) Soltar el botón: **Nivel guardado**.
+1. (sensor) Mantener «P2» 5 s: **2 pitidos**.
+2. (sensor) Soltar «P2»: **Los leds muestran el nivel actual (por ejemplo, nivel 1)**.
+3. (sensor) Pulsar «Subida» (UP) hasta el nivel deseado (0-6).
+4. (sensor) Soltar «Subida»: **Los leds muestran el nivel elegido (por ejemplo, nivel 3)**.
+5. (sensor) Mantener «P2» 5 s para guardar: **3 pitidos**.
+6. (sensor) Soltar «P2»: **Nivel de vibración guardado**.
+
+Hay 6 leds, numerados del 1 al 6, y se encienden tantos como el nivel: en el nivel 1, el 1; en el nivel 3, el 1, el 2 y el 3 (dibujos de la p. 9). Los niveles son 7, del 0 al 6, y en el 0 el sensor no actúa (usuario, 2026-12-14).
 
 ### 06 Eliminar el sensor (p. 10)
 

@@ -1,0 +1,10 @@
+archivo,pagina,tipo,seccion,x0,y0,x1,y1,ancho_px,alto_px,piezas,descripcion,articulos
+paginas/p01.png,1,pagina,,0,0,595,842,1241,1754,624,"Portada: dimmer Teleco STICK433DT, cotas 360 × 30 × 20 mm (página entera)",dimmer_cross
+paginas/p02.png,2,pagina,,0,0,842,595,1754,1241,896,"Conexiones (P1, 24 V, bornes LED y 1-10 V) y emisor de 3 canales (CH1 ON, CH2 intensidad, CH3 OFF) (página entera)",dimmer_cross
+paginas/p03.png,3,pagina,,0,0,842,595,1754,1241,428,1.0 Elegir entrada 1-10 V u ON/OFF/DIM (P2 ×5) y advertencias (página entera),dimmer_cross
+paginas/p04.png,4,pagina,,0,0,842,595,1754,1241,585,"1.1 Memorizar el primer emisor (P2 y botón, antes de 10 s) (página entera)",dimmer_cross
+paginas/p05.png,5,pagina,,0,0,842,595,1754,1241,488,1.2 Memorizar más emisores (página entera),dimmer_cross
+paginas/p06.png,6,pagina,,0,0,842,595,1754,1241,928,2.1 Borrar un emisor (P2 ×3) y 2.2 borrar todos (P2 ×10) (página entera),dimmer_cross
+paginas/p07.png,7,pagina,,0,0,842,595,1754,1241,555,"4 Funciones con P1: memorizar, borrar uno, borrar todos (página entera)",dimmer_cross
+imagenes/p08_img1.png,8,imagen,,94,504,452,644,498,196,1,Características técnicas y posición de montaje,dimmer_cross
+paginas/p08.png,8,pagina,,0,0,595,842,1241,1754,107,Características técnicas y posición de montaje (página entera),dimmer_cross

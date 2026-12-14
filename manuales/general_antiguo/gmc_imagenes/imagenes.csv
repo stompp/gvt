@@ -1,0 +1,4 @@
+archivo,pagina,tipo,seccion,x0,y0,x1,y1,ancho_px,alto_px,piezas,descripcion,articulos
+imagenes/p01_img1.png,1,imagen,,456,664,637,801,503,377,1,,
+paginas/p01.png,1,pagina,,0,0,596,790,1242,1646,273,Conexión eléctrica (gris con azul) y regulación de los finales de carrera A y B,gmc
+paginas/p02.png,2,pagina,,0,0,596,790,1242,1646,463,"Cierre automático: cable gris al negro (motor a la derecha, fig. 1) o al marrón (a la izquierda, fig. 2)",gmc

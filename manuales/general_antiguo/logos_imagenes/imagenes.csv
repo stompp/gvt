@@ -1,0 +1,12 @@
+archivo,pagina,tipo,seccion,x0,y0,x1,y1,ancho_px,alto_px,piezas,descripcion,articulos
+imagenes/p01_img1.png,1,imagen,,34,129,143,255,300,348,1,Aplicaciones (toldo y persiana) y motor Logos,logos
+imagenes/p01_img2.png,1,imagen,,209,87,405,384,214,325,1,,
+imagenes/p01_img3.png,1,imagen,,144,504,295,784,181,337,1,,
+imagenes/p02_img1.png,2,imagen,,223,289,403,503,257,306,1,,
+imagenes/p02_img2.png,2,imagen,,120,127,176,248,80,173,1,,
+imagenes/p02_img3.png,2,imagen,,36,286,130,506,134,316,1,,
+imagenes/p03_img1.png,3,imagen,,1,140,151,777,122,589,1,,
+imagenes/p04_img1.png,4,imagen,,7,137,177,777,144,593,1,,
+imagenes/p05_img1.png,5,imagen,,14,153,339,652,389,598,1,,
+imagenes/p06_img1.png,6,imagen,,18,143,599,241,781,131,1,,
+imagenes/p06_img2.png,6,imagen,,89,456,510,610,477,175,1,,

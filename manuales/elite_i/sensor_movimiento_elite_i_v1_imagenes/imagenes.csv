@@ -1,0 +1,18 @@
+archivo,pagina,tipo,seccion,x0,y0,x1,y1,ancho_px,alto_px,piezas,descripcion,articulos
+imagenes/p01_zona1.png,1,zona,,36,187,384,459,726,569,4,Portada: Sensor de movimiento Elite-i v1,sensor_movimiento_elite_i_v1
+imagenes/p04_zona1.png,4,zona,01 Descripción del producto,110,396,172,445,130,102,6,Producto o pictogramas de la descripción,sensor_movimiento_elite_i_v1
+imagenes/p04_zona2.png,4,zona,01 Descripción del producto,110,308,172,357,130,102,6,Producto o pictogramas de la descripción,sensor_movimiento_elite_i_v1
+imagenes/p04_zona3.png,4,zona,01 Descripción del producto,239,396,301,445,131,102,6,Producto o pictogramas de la descripción,sensor_movimiento_elite_i_v1
+imagenes/p04_zona4.png,4,zona,01 Descripción del producto,239,308,301,357,131,102,6,Producto o pictogramas de la descripción,sensor_movimiento_elite_i_v1
+paginas/p04.png,4,pagina,01 Descripción del producto,0,0,420,595,875,1241,167,Página 4 renderizada: Descripción del producto (pasos con botones y respuestas),sensor_movimiento_elite_i_v1
+imagenes/p05_img1.png,5,imagen,02 Características técnicas,90,110,326,295,1106,866,1,Producto con cotas o ficha técnica,sensor_movimiento_elite_i_v1
+imagenes/p05_img2.png,5,imagen,02 Características técnicas,168,364,400,514,862,556,1,Producto con cotas o ficha técnica,sensor_movimiento_elite_i_v1
+imagenes/p06_img1.png,6,imagen,03 Emisores compatibles,98,307,181,390,295,295,1,Foto de un emisor o automatismo compatible (sin identificar uno a uno),sensor_movimiento_elite_i_v1
+imagenes/p06_img2.png,6,imagen,03 Emisores compatibles,235,307,318,389,309,308,1,Foto de un emisor o automatismo compatible (sin identificar uno a uno),sensor_movimiento_elite_i_v1
+imagenes/p06_img3.png,6,imagen,03 Emisores compatibles,113,95,160,242,177,557,1,Foto de un emisor o automatismo compatible (sin identificar uno a uno),sensor_movimiento_elite_i_v1
+imagenes/p06_img4.png,6,imagen,03 Emisores compatibles,246,95,292,243,174,550,1,Foto de un emisor o automatismo compatible (sin identificar uno a uno),sensor_movimiento_elite_i_v1
+imagenes/p07_img1.png,7,imagen,04 Funcionamiento,339,150,400,290,233,538,1,Ilustración de «Funcionamiento»,sensor_movimiento_elite_i_v1
+imagenes/p08_img1.png,8,imagen,05 Programación,154,248,185,327,111,282,1,Ilustración de «Programación»,sensor_movimiento_elite_i_v1
+imagenes/p08_img2.png,8,imagen,05 Programación,267,248,302,327,118,269,1,Ilustración de «Programación»,sensor_movimiento_elite_i_v1
+paginas/p08.png,8,pagina,05 Programación,0,0,420,595,875,1241,524,Página 8 renderizada: Programación (pasos con botones y respuestas),sensor_movimiento_elite_i_v1
+paginas/p09.png,9,pagina,06 Eliminación,0,0,420,595,875,1241,524,Página 9 renderizada: Eliminación (pasos con botones y respuestas),sensor_movimiento_elite_i_v1

@@ -1,0 +1,10 @@
+archivo,pagina,tipo,seccion,x0,y0,x1,y1,ancho_px,alto_px,piezas,descripcion,articulos
+imagenes/p01_img1.png,1,imagen,,347,88,604,269,250,176,1,,
+imagenes/p01_zona2.png,1,zona,,10,87,104,179,197,194,8,,
+imagenes/p02_zona1.png,2,zona,,309,100,607,402,622,630,8,Central con los potenciómetros de sol y viento,central_sv_cronos
+imagenes/p02_img2.png,2,imagen,,9,388,120,459,139,88,1,,
+imagenes/p02_zona3.png,2,zona,,270,499,603,706,695,432,4,Botón SEL y configuración solo viento / sol y viento,central_sv_cronos
+imagenes/p03_img1.png,3,imagen,,29,116,565,291,595,194,1,"Función sol: bajar, pausa y subir",central_sv_cronos
+imagenes/p03_img2.png,3,imagen,,60,465,558,633,596,202,1,"Función viento: subir, autoprotección y mando manual",central_sv_cronos
+imagenes/p04_img1.png,4,imagen,,16,156,554,393,607,267,1,Tabla de tiempos de activación (modo utilización y modo demo),central_sv_cronos
+imagenes/p04_img2.png,4,imagen,,476,547,633,658,433,306,1,,

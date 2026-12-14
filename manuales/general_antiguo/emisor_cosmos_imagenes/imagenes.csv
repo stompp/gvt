@@ -1,0 +1,3 @@
+archivo,pagina,tipo,seccion,x0,y0,x1,y1,ancho_px,alto_px,piezas,descripcion,articulos
+paginas/p01.png,1,pagina,,0,0,842,595,1754,1241,1346,"Datos técnicos, advertencias de pilas y declaración de conformidad (hoja repetida dos veces)",emisor_cosmos
+paginas/p02.png,2,pagina,,0,0,842,595,1754,1241,7183,"Procedimiento para copiar un código entre transmisores, con figuras",emisor_cosmos

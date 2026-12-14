@@ -10,9 +10,16 @@ Leer detenidamente estas instrucciones de montaje antes de cualquier uso y conse
 
 ## 1. Descripción del producto (p. 4)
 
-Este sensor protege el toldo. Se instala en la barra de carga, capta la vibración que produce el viento y, cuando se supera el valor fijado, manda al motor la orden de recogida.
+Este sensor protege el toldo. Se instala en la barra de carga, en su interior (usuario, 2026-12-14), capta la vibración que produce el viento y, cuando se supera el valor fijado, manda al motor la orden de recogida.
 
 Tiene nueve niveles de regulación y funciona con dos pilas AAA, sin ningún cable: la instalación es sencilla.
+
+**Atención (dibujos de la p. 4):**
+
+- no exponerlo a la lluvia;
+- no mojarlo con agua del grifo;
+- no golpearlo;
+- no taladrarlo.
 
 ## 2. Características técnicas (p. 5)
 

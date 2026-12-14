@@ -1,0 +1,4 @@
+archivo,pagina,tipo,seccion,x0,y0,x1,y1,ancho_px,alto_px,piezas,descripcion,articulos
+imagenes/p01_img1.png,1,imagen,,453,30,634,166,503,377,1,,
+paginas/p01.png,1,pagina,,0,0,595,789,1240,1644,114,Funcionamiento y codificación del emisor (interruptores 1-10),gmr
+paginas/p02.png,2,pagina,,0,0,595,789,1240,1644,307,"Conexionado a 220 V, programación modo 1 y modo 2, reset y mando centralizado",gmr

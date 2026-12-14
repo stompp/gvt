@@ -1,0 +1,14 @@
+archivo,pagina,tipo,seccion,x0,y0,x1,y1,ancho_px,alto_px,piezas,descripcion,articulos
+imagenes/p01_zona1.png,1,zona,,193,166,338,491,304,679,4,Portada: Motor Elite-i Solar S35-13 / S45-20,elite_i_solar
+imagenes/p04_img1.png,4,imagen,,158,75,344,215,770,579,1,,
+imagenes/p04_img2.png,4,imagen,,91,378,168,514,264,468,1,,
+imagenes/p04_zona3.png,4,zona,,243,378,316,514,154,285,2,,
+imagenes/p05_img1.png,5,imagen,,28,311,402,454,777,299,1,,
+imagenes/p06_img1.png,6,imagen,,238,80,297,232,219,562,1,,
+imagenes/p06_img2.png,6,imagen,,46,485,72,519,90,116,1,,
+imagenes/p06_img3.png,6,imagen,,107,80,162,232,238,666,1,,
+paginas/p06.png,6,pagina,,0,0,420,595,875,1241,216,Página 6 renderizada: esquema (pasos con botones y respuestas),elite_i_solar
+paginas/p07.png,7,pagina,,0,0,420,595,875,1241,390,Página 7 renderizada: esquema (pasos con botones y respuestas),elite_i_solar
+paginas/p08.png,8,pagina,,0,0,420,595,875,1241,638,Página 8 renderizada: esquema (pasos con botones y respuestas),elite_i_solar
+paginas/p09.png,9,pagina,,0,0,420,595,875,1241,477,Página 9 renderizada: esquema (pasos con botones y respuestas),elite_i_solar
+paginas/p10.png,10,pagina,,0,0,420,595,875,1241,155,Página 10 renderizada: esquema (pasos con botones y respuestas),elite_i_solar
