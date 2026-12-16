@@ -31,7 +31,7 @@ Emisor 1 canal Elite-i, emisor 15 canales Elite-i, emisor pared 1 canal Elite-i 
 
 ## 04 Funcionamiento (p. 7)
 
-Tiene un potenciómetro de 1 a 9 posiciones. Cuando se supera la intensidad fijada, manda la orden de recogida. Cada posición más lo hace más resistente al movimiento: tarda más en mandar la señal.
+Tiene un potenciómetro de 1 a 9 posiciones. Cuando se supera la intensidad fijada, manda la orden de recogida. Cada posición más necesita más movimiento para actuar: la 1 es la más sensible y la 9, la que menos. La posición no cambia el tiempo que tarda en mandar la orden (usuario, 2026-12-16).
 
 **Atención:** la posición 0 está reservada para la programación y no manda recoger. La carcasa tiene que estar montada sobre el soporte para que el sensor detecte el movimiento.
 

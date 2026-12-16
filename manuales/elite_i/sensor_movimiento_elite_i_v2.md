@@ -31,7 +31,7 @@ Emisor 1 canal Elite-i, emisor 15 canales Elite-i, emisor pared 1 canal Elite-i 
 
 ## 04 Funcionamiento (p. 7)
 
-Tiene 7 niveles de sensibilidad, del 0 al 6, y en el 0 el sensor no actúa (usuario, 2026-12-14; el manual dice «6 niveles» en la p. 7 y «0-6» en la p. 9). Cuando se supera la intensidad fijada, manda la orden de recogida. Cada nivel más lo hace más resistente al movimiento: tarda más en mandar la señal.
+Tiene 7 niveles de sensibilidad, del 0 al 6, y en el 0 el sensor no actúa (usuario, 2026-12-14; el manual dice «6 niveles» en la p. 7 y «0-6» en la p. 9). Cuando se supera la intensidad fijada, manda la orden de recogida. Cada nivel más necesita más movimiento para actuar: el 1 es el más sensible y el 6, el que menos. El nivel no cambia el tiempo que tarda en mandar la orden (usuario, 2026-12-16).
 
 **Atención:** la carcasa tiene que estar montada sobre el soporte para que el sensor detecte el movimiento.
 
