@@ -46,6 +46,7 @@ Cómo responde el equipo: un **movimiento** es un pequeño giro de subida y baja
 
 ### 04 Asignar el primer emisor al motor (pp. 8-9)
 
+Para: dar de alta el primer mando en un motor nuevo o borrado, para poder manejarlo.
 Condición previa: Motor recién alimentado; menos de 10 s entre pasos; con varios motores, alimentar uno cada vez.
 
 1. (motor) Dar corriente: **Sin emisores: 1 movimiento y 1 pitido; con un emisor programado: 1 movimiento**.
@@ -55,12 +56,14 @@ Como en el GSM Elite-i: «Stop» 2 s, sin «P2». Si el motor ya tenía emisor, 
 
 ### 05 Invertir el sentido de giro (p. 10)
 
+Para: que el toldo baje al pulsar «Bajada» y suba al pulsar «Subida», si ha quedado al revés (le doy a bajar y sube).
 Condición previa: Sin finales de carrera programados.
 
 1. (emisor programado) «Subida» y «Bajada» a la vez 2 s: **1 movimiento**.
 
 ### 06.1.1 Programar el final de carrera de bajada (p. 12)
 
+Para: fijar hasta dónde baja el toldo: el punto en que se para al bajar.
 Condición previa: Finales sin programar.
 
 1. (motor) Llevar a la posición de bajada (a pulsaciones).
@@ -70,6 +73,7 @@ Primero el de bajada: sin él no se puede programar el de subida.
 
 ### 06.1.2 Programar el final de subida (cierre por presión) (p. 13)
 
+Para: que el toldo de cofre cierre del todo al subir: se para solo al apretar contra el cofre (por presión).
 Condición previa: Final de bajada programado.
 
 1. (emisor programado) Mantener «Subida» 2 s.
@@ -77,6 +81,7 @@ Condición previa: Final de bajada programado.
 
 ### 06.2 Borrar los finales de carrera (p. 14)
 
+Para: borrar dónde se para el toldo arriba y abajo, para volver a ajustarlo si no se para donde debe.
 1. (emisor programado) «P2» 1 s: **1 movimiento y 1 pitido**.
 2. (emisor programado) «Bajada» 1 s: **1 movimiento y 1 pitido**.
 3. (emisor programado) «P2» 1 s: **2 movimientos y 3 pitidos**.
@@ -85,6 +90,7 @@ Para modificar los finales (06.3) hay que modificar los dos: borrarlos y volver 
 
 ### 07.1 Programar la parada intermedia (p. 16)
 
+Para: que el toldo se pare a media altura, o en otra posición fija entre arriba y abajo, y poder llevarlo ahí con el mando.
 Condición previa: Finales de carrera programados.
 
 1. (motor) Llevar el motor al punto deseado.
@@ -94,12 +100,14 @@ Condición previa: Finales de carrera programados.
 
 ### 07.2 Ir a la parada intermedia (p. 17)
 
+Para: llevar el toldo con el mando a la posición intermedia guardada (media altura).
 Condición previa: Parada intermedia programada.
 
 1. (emisor programado) Mantener «Stop» 2 s desde cualquier posición.
 
 ### 07.3 Borrar la parada intermedia (p. 17)
 
+Para: quitar la posición intermedia guardada: el toldo deja de pararse a media altura.
 Condición previa: El motor en la parada intermedia.
 
 1. (emisor programado) Ir a la parada intermedia («Stop» 2 s).
@@ -111,12 +119,14 @@ Es la misma botonera que programarla: cambia la respuesta final (1 movimiento y 
 
 ### 08.1 Copiar un emisor desde otro (p. 18)
 
+Para: que un mando nuevo haga lo mismo que uno que ya funciona: se añade desde el mando ya programado, sin cortar la corriente.
 1. (emisor programado) «P2» 1 s: **1 movimiento y 1 pitido**.
 2. (emisor programado) «P2» 1 s: **1 movimiento y 1 pitido**.
 3. (emisor nuevo) «P2» 1 s: **2 movimientos y 3 pitidos**.
 
 ### 08.2 Eliminar un emisor desde otro (p. 19)
 
+Para: que un mando deje de funcionar (perdido, roto o que ya no se usa) sin tocar los demás. Hace falta otro mando que funcione.
 Condición previa: Al menos 2 emisores programados.
 
 1. (emisor que se mantiene) «P2» 1 s: **1 movimiento y 1 pitido**.
@@ -125,6 +135,7 @@ Condición previa: Al menos 2 emisores programados.
 
 ### 08.3 Eliminar todos los emisores (p. 20)
 
+Para: que ya no funcione ningún mando con el motor, por ejemplo si se ha perdido uno y se quieren dar de alta de nuevo los que quedan.
 Condición previa: Un emisor programado.
 
 1. (emisor programado) «P2» 1 s: **1 movimiento y 1 pitido**.
@@ -133,6 +144,7 @@ Condición previa: Un emisor programado.
 
 ### 08.4 Recuperar la memoria de un motor programado (p. 21)
 
+Para: meter un mando nuevo en un motor ya programado cuando no queda ningún mando que funcione (perdido o roto), sin perder la programación.
 Condición previa: Motor ya programado.
 
 1. (emisor nuevo) «Stop» 2 s: **2 movimientos y 3 pitidos**.
@@ -141,6 +153,7 @@ El manual solo da este paso, sin cortar la corriente (en los Elite-i, cortar 5 s
 
 ### 09 Activar o desactivar hombre presente (p. 22)
 
+Para: que el motor solo funcione mientras se mantiene pulsado el botón, o que haga el recorrido completo con una pulsación.
 1. (emisor programado) «P2» 1 s: **1 movimiento y 1 pitido**.
 2. (emisor programado) «Subida» 1 s: **1 movimiento y 1 pitido**.
 3. (emisor programado) «Bajada» 1 s: **Activado: 1 movimiento y 1 pitido; desactivado: 2 movimientos y 3 pitidos**.

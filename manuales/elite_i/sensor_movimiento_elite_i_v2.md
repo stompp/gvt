@@ -41,6 +41,7 @@ Cómo responde el equipo: un **movimiento** es un pequeño giro de subida y baja
 
 ### 05 Programar el sensor en el motor (p. 8)
 
+Para: que el sensor de movimiento recoja el toldo cuando el viento lo mueve. Hace falta un mando ya programado en el motor.
 Condición previa: Motor con un emisor programado.
 
 1. (emisor programado) «P2» 1 s: **1 movimiento y 1 pitido**.
@@ -49,6 +50,7 @@ Condición previa: Motor con un emisor programado.
 
 ### 05.1 Regular el nivel de vibración (p. 9)
 
+Para: cambiar con cuánto movimiento recoge el sensor el toldo. Si lo recoge con muy poco aire, subir el nivel: el 1 es el más sensible y el 6, el que menos; en el 0 no actúa.
 Condición previa: Menos de 10 s entre pasos; si no, sale solo.
 
 1. (sensor) Mantener «P2» 5 s: **2 pitidos**.
@@ -62,6 +64,7 @@ Hay 6 leds, numerados del 1 al 6, y se encienden tantos como el nivel: en el niv
 
 ### 06 Eliminar el sensor (p. 10)
 
+Para: que el sensor de movimiento deje de mandar sobre el motor, para quitarlo.
 1. (emisor que se mantiene) «P2» 1 s: **1 movimiento y 1 pitido**.
 2. (emisor que se mantiene) «P2» 1 s: **1 movimiento y 1 pitido**.
 3. (sensor) «P2» 1 s: **2 movimientos y 3 pitidos**.

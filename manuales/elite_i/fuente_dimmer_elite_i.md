@@ -46,11 +46,13 @@ Cómo responde el equipo: un **parpadeo** es un destello de los leds conectados.
 
 ### 06 Programar un emisor (p. 10)
 
+Para: que el mando encienda y apague las luces LED: dar de alta el primer mando en la fuente.
 1. (equipo) Dar corriente: **1 parpadeo del led**.
 2. (emisor nuevo) Mantener «Stop»: **2 parpadeos del led**.
 
 ### 07.1 Copiar un emisor desde otro (p. 11)
 
+Para: que un mando nuevo encienda las luces LED igual que uno que ya funciona.
 1. (emisor programado) «P2» 1 s: **1 parpadeo del led**.
 2. (emisor programado) «P2» 1 s: **1 parpadeo del led**.
 3. (emisor nuevo) «P2» 1 s: **2 parpadeos del led**.
@@ -59,6 +61,7 @@ La respuesta son parpadeos de los leds.
 
 ### 07.2 Eliminar un emisor desde otro (p. 12)
 
+Para: que un mando deje de funcionar (perdido, roto o que ya no se usa) sin tocar los demás. Hace falta otro mando que funcione.
 Condición previa: Al menos 2 emisores programados.
 
 1. (emisor que se mantiene) «P2» 1 s: **1 parpadeo del led**.
@@ -69,6 +72,7 @@ La respuesta son parpadeos de los leds.
 
 ### 08 Borrado completo (p. 13)
 
+Para: dejar el equipo como recién salido de fábrica, sin ningún mando, para volver a programarlo desde cero.
 1. (emisor programado) «P2» 1 s: **1 parpadeo del led**.
 2. (emisor programado) «Stop» 1 s: **1 parpadeo del led**.
 3. (emisor programado) «P2» 1 s: **2 parpadeos del led**.

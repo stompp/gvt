@@ -48,6 +48,7 @@ Cómo responde el equipo: un **movimiento** es un pequeño giro de subida y baja
 
 ### 01.4.1 Entrar en programación desde el motor (p. 7)
 
+Para: poner el motor en programación con su botón P1, sin usar un mando.
 1. (motor) Mantener «P1» del motor: **1 movimiento y 1 pitido**.
 
 ### 01.4.2 Bloqueo del motor (p. 7)
@@ -58,14 +59,17 @@ El manual no dice cómo se desbloquea.
 
 ### 01.4.3 Invertir el sentido de giro desde el motor (p. 8)
 
+Para: que el toldo baje al pulsar «Bajada» y suba al pulsar «Subida», si ha quedado al revés (le doy a bajar y sube).
 1. (motor) Mantener «P1» del motor: **3 movimientos y 3 pitidos**.
 
 ### 01.4.4 Restablecer los ajustes de fábrica (p. 8)
 
+Para: dejar el motor como recién salido de fábrica, sin ningún mando, para volver a programarlo desde cero.
 1. (motor) Mantener «P1» del motor: **4 movimientos y 3 pitidos**.
 
 ### 03 Configurar el primer emisor (p. 10)
 
+Para: dar de alta el primer mando en un motor nuevo o borrado, para poder manejarlo.
 Condición previa: Con varios motores, alimentar uno cada vez.
 
 1. (motor) Mantener «P1» del motor: **1 movimiento y 1 pitido**.
@@ -73,12 +77,14 @@ Condición previa: Con varios motores, alimentar uno cada vez.
 
 ### 04 Invertir el sentido de giro desde el emisor (p. 11)
 
+Para: que el toldo baje al pulsar «Bajada» y suba al pulsar «Subida», si ha quedado al revés (le doy a bajar y sube).
 Condición previa: Sin finales de carrera programados.
 
 1. (emisor programado) «Subida» y «Bajada» a la vez 2 s: **1 movimiento**.
 
 ### 05 Cambiar de modo Elite-i o Elite-i Box (p. 12)
 
+Para: elegir si el motor trabaja como Elite-i o como Elite-i Box (toldo de cofre, que cierra por presión).
 1. (emisor programado) «P2» 1 s: **1 movimiento y 1 pitido**.
 2. (emisor programado) «Subida» 1 s: **1 movimiento y 1 pitido**.
 3. (emisor programado) «Subida»: **Modo Elite-i (de fábrica): 1 movimiento y 1 pitido; modo Elite-i Box: 2 movimientos y 3 pitidos**.
@@ -87,6 +93,7 @@ La misma botonera para los dos modos; la respuesta dice en cuál queda.
 
 ### 06.1 Modo Elite-i: final de bajada (p. 13)
 
+Para: fijar hasta dónde baja el toldo: el punto en que se para al bajar.
 Condición previa: Modo Elite-i; finales sin programar.
 
 1. (motor) Llevar a la posición de bajada.
@@ -94,6 +101,7 @@ Condición previa: Modo Elite-i; finales sin programar.
 
 ### 06.2 Modo Elite-i: final de subida (p. 14)
 
+Para: fijar hasta dónde sube el toldo: el punto en que se para al subir.
 Condición previa: Modo Elite-i; finales sin programar.
 
 1. (motor) Llevar a la posición de subida.
@@ -101,6 +109,7 @@ Condición previa: Modo Elite-i; finales sin programar.
 
 ### 06.3.1 Modo Elite-i: modificar el final de bajada (p. 16)
 
+Para: cambiar hasta dónde baja el toldo cuando ya estaba programado y no se para donde debe.
 Condición previa: Modo Elite-i; finales programados.
 
 1. (emisor programado) En cualquier punto, «Stop» y «Bajada» a la vez 5 s: **1 movimiento y 1 pitido**.
@@ -110,6 +119,7 @@ No se pueden modificar los dos a la vez; se puede modificar solo uno.
 
 ### 06.3.2 Modo Elite-i: modificar el final de subida (p. 16)
 
+Para: cambiar hasta dónde sube el toldo cuando ya estaba programado y no se para donde debe.
 Condición previa: Modo Elite-i; finales programados.
 
 1. (emisor programado) En cualquier punto, «Stop» y «Subida» a la vez 5 s: **1 movimiento y 1 pitido**.
@@ -117,6 +127,7 @@ Condición previa: Modo Elite-i; finales programados.
 
 ### 06.4 / 07.4 Borrar los finales de carrera (pp. 17 y 21)
 
+Para: borrar dónde se para el toldo arriba y abajo, para volver a ajustarlo si no se para donde debe.
 1. (emisor programado) «P2» 1 s: **1 movimiento y 1 pitido**.
 2. (emisor programado) «Bajada» 1 s: **1 movimiento y 1 pitido**.
 3. (emisor programado) «P2» 1 s: **2 movimientos y 3 pitidos**.
@@ -125,6 +136,7 @@ Igual en los dos modos.
 
 ### 07.1 Modo Box: final de bajada (p. 18)
 
+Para: fijar hasta dónde baja el toldo de cofre (motor en modo Box).
 Condición previa: Modo Elite-i Box; finales sin programar.
 
 1. (motor) Llevar a la posición de bajada.
@@ -134,6 +146,7 @@ En modo Box, primero el final de bajada.
 
 ### 07.2 Modo Box: final de subida por presión (p. 19)
 
+Para: que el toldo de cofre cierre del todo al subir: se para solo al apretar contra el cofre (por presión).
 Condición previa: Modo Elite-i Box; final de bajada programado.
 
 1. (emisor programado) Mantener «Subida» 2 s.
@@ -159,6 +172,7 @@ El manual no explica qué hace la función.
 
 ### 08.1 Programar la parada intermedia (p. 23)
 
+Para: que el toldo se pare a media altura, o en otra posición fija entre arriba y abajo, y poder llevarlo ahí con el mando.
 Condición previa: Finales programados.
 
 1. (motor) Llevar el motor al punto deseado.
@@ -168,10 +182,12 @@ Condición previa: Finales programados.
 
 ### 08.2 Ir a la parada intermedia (p. 24)
 
+Para: llevar el toldo con el mando a la posición intermedia guardada (media altura).
 1. (emisor programado) Mantener «Stop» 2 s desde cualquier posición.
 
 ### 08.3 Borrar la parada intermedia (p. 24)
 
+Para: quitar la posición intermedia guardada: el toldo deja de pararse a media altura.
 1. (emisor programado) Ir a la parada intermedia.
 2. (emisor programado) «P2» 1 s: **1 movimiento y 1 pitido**.
 3. (emisor programado) «Stop» 1 s: **1 movimiento y 1 pitido**.
@@ -179,12 +195,14 @@ Condición previa: Finales programados.
 
 ### 09.1 Copiar un emisor desde otro (p. 25)
 
+Para: que un mando nuevo haga lo mismo que uno que ya funciona: se añade desde el mando ya programado, sin cortar la corriente.
 1. (emisor programado) «P2» 1 s: **1 movimiento y 1 pitido**.
 2. (emisor programado) «P2» 1 s: **1 movimiento y 1 pitido**.
 3. (emisor nuevo) «P2» 1 s: **2 movimientos y 3 pitidos**.
 
 ### 09.2 Eliminar un emisor desde otro (p. 26)
 
+Para: que un mando deje de funcionar (perdido, roto o que ya no se usa) sin tocar los demás. Hace falta otro mando que funcione.
 Condición previa: Al menos 2 emisores programados.
 
 1. (emisor que se mantiene) «P2» 1 s: **1 movimiento y 1 pitido**.
@@ -193,6 +211,7 @@ Condición previa: Al menos 2 emisores programados.
 
 ### 09.3 Eliminar todos los emisores (p. 27)
 
+Para: que ya no funcione ningún mando con el motor, por ejemplo si se ha perdido uno y se quieren dar de alta de nuevo los que quedan.
 1. (emisor programado) «P2» 1 s: **1 movimiento y 1 pitido**.
 2. (emisor programado) «Stop» 1 s: **1 movimiento y 1 pitido**.
 3. (emisor programado) «P2» 1 s: **2 movimientos y 3 pitidos**.

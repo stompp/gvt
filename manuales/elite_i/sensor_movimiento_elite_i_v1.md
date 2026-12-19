@@ -41,6 +41,7 @@ Cómo responde el equipo: un **movimiento** es un pequeño giro de subida y baja
 
 ### 05 Programar el sensor en el motor (p. 8)
 
+Para: que el sensor de movimiento recoja el toldo cuando el viento lo mueve. Hace falta un mando ya programado en el motor.
 Condición previa: Potenciómetro en 0; motor con un emisor programado.
 
 1. (sensor) Poner el potenciómetro en 0.
@@ -52,6 +53,7 @@ Es la global elite_copiar_emisor con el botón «S1» del sensor y el potencióm
 
 ### 06 Eliminar el sensor (p. 9)
 
+Para: que el sensor de movimiento deje de mandar sobre el motor, para quitarlo.
 Condición previa: Potenciómetro en 0; sensor programado.
 
 1. (sensor) Poner el potenciómetro en 0.

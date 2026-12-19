@@ -77,6 +77,7 @@ Cómo responde el equipo: un **movimiento** es un pequeño giro de subida y baja
 
 ### 06 Programar la central en el motor (p. 9)
 
+Para: que la central sol-viento recoja el toldo con viento (y lo baje con sol, en automático). Hace falta un mando ya programado en el motor.
 Condición previa: Motor con un emisor programado.
 
 1. (emisor programado) «P2» 1 s: **1 movimiento y 1 pitido**.
@@ -87,6 +88,7 @@ Con un emisor de 15 canales no se pueden programar todos los motores a la vez de
 
 ### 07 Eliminar la central desde un emisor (p. 10)
 
+Para: que la central sol-viento deje de mandar sobre el motor, para quitarla o cambiarla.
 Condición previa: Central programada en el motor.
 
 1. (emisor programado) «P2» 1 s: **1 movimiento y 1 pitido**.
@@ -95,11 +97,13 @@ Condición previa: Central programada en el motor.
 
 ### 05 Regular el umbral de sol o de viento (p. 9)
 
+Para: cambiar con cuánto viento se recoge el toldo, o con cuánto sol se baja (niveles 0 a 4).
 1. (central) Mantener el botón de viento o de sol 4 s: **El indicador correspondiente parpadea**.
 2. (central) Pulsar el mismo botón para cambiar de nivel: **Pasa de 0 a 4 en bucle**.
 
 ### 08 Activar el modo manual (p. 11)
 
+Para: que la central solo recoja el toldo con viento y no lo baje con el sol; el toldo se baja con el mando.
 1. (emisor programado) «Subida» y «Bajada» a la vez 1 s.
 2. (emisor programado) «Bajada» 1 s: **1 movimiento y 1 pitido**.
 
@@ -107,6 +111,7 @@ Con varios motores, el modo se activa por separado desde el emisor de cada uno.
 
 ### 08 Activar el modo automático (p. 11)
 
+Para: que la central también baje el toldo con sol, y lo recoja con viento o cuando se va el sol.
 1. (emisor programado) «Subida» y «Bajada» a la vez 1 s.
 2. (emisor programado) «Subida» 1 s: **2 movimientos y 3 pitidos**.
 

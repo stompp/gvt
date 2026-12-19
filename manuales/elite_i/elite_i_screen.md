@@ -50,6 +50,7 @@ Cómo responde el equipo: un **movimiento** es un pequeño giro de subida y baja
 
 ### 04 Asignar el primer emisor al motor (pp. 8-9)
 
+Para: dar de alta el primer mando en un motor nuevo o borrado, para poder manejarlo.
 Condición previa: Motor recién alimentado; menos de 10 s entre pasos; con varios motores, alimentar uno cada vez.
 
 1. (motor) Dar corriente: **Sin emisores: 1 movimiento y 1 pitido; con un emisor programado: 1 movimiento**.
@@ -61,12 +62,14 @@ Si el motor ya tenía emisor (respuesta B), el reconocimiento conserva su estado
 
 ### 05 Invertir el sentido de giro (p. 10)
 
+Para: que el estor baje al pulsar «Bajada» y suba al pulsar «Subida», si ha quedado al revés (le doy a bajar y sube).
 Condición previa: Sin finales de carrera programados.
 
 1. (emisor programado) «Subida» y «Bajada» a la vez 2 s: **1 movimiento**.
 
 ### 06.1.1 Programación manual del final de bajada (p. 12)
 
+Para: fijar hasta dónde baja el estor: el punto en que se para al bajar.
 Condición previa: Finales sin programar.
 
 1. (motor) Llevar a la posición de bajada (a pulsaciones: mantener 2 s el botón).
@@ -76,6 +79,7 @@ Compatible con cerrojillo y sin cerrojillo (07).
 
 ### 06.1.2 Programación manual del final de subida (p. 13)
 
+Para: fijar hasta dónde sube el estor: el punto en que se para al subir.
 Condición previa: Finales sin programar.
 
 1. (motor) Llevar a la posición de subida.
@@ -85,6 +89,7 @@ Compatible con cerrojillo y sin cerrojillo (07).
 
 ### 06.2 Programación automática de los finales (p. 14)
 
+Para: que el motor encuentre solo dónde pararse arriba y abajo, sin ajustarlo a mano (sin cerrojillo).
 Condición previa: Finales sin programar; sin cerrojillo.
 
 1. (emisor programado) Mantener pulsado «Subida»: **El motor sube hasta su punto máximo y después baja, reconociendo solo los puntos de parada**.
@@ -94,6 +99,7 @@ Incompatible con cerrojillo (07).
 
 ### 06.3 Programación semiautomática de los finales (p. 15)
 
+Para: que el motor encuentre solo dónde pararse arriba y ajustar a mano dónde se para abajo (sin cerrojillo).
 Condición previa: Finales sin programar; sin cerrojillo.
 
 1. (emisor programado) Mantener pulsado «Subida»: **El motor sube hasta su punto máximo y después baja**.
@@ -103,6 +109,7 @@ Incompatible con cerrojillo (07).
 
 ### 06.4.1 Modificar el final de carrera de bajada (p. 17)
 
+Para: cambiar hasta dónde baja el estor cuando ya estaba programado y no se para donde debe.
 Condición previa: Finales programados.
 
 1. (emisor programado) En cualquier punto, «Stop» y «Bajada» a la vez 5 s: **1 movimiento y 1 pitido**.
@@ -112,6 +119,7 @@ No se pueden modificar los dos a la vez; se puede modificar solo uno.
 
 ### 06.4.2 Modificar el final de carrera de subida (p. 17)
 
+Para: cambiar hasta dónde sube el estor cuando ya estaba programado y no se para donde debe.
 Condición previa: Finales programados.
 
 1. (emisor programado) En cualquier punto, «Stop» y «Subida» a la vez 5 s: **1 movimiento y 1 pitido**.
@@ -119,12 +127,14 @@ Condición previa: Finales programados.
 
 ### 06.5 Borrar los finales de carrera (p. 18)
 
+Para: borrar dónde se para el estor arriba y abajo, para volver a ajustarlo si no se para donde debe.
 1. (emisor programado) «P2» 1 s: **1 movimiento y 1 pitido**.
 2. (emisor programado) «Bajada» 1 s: **1 movimiento y 1 pitido**.
 3. (emisor programado) «P2» 1 s: **2 movimientos y 3 pitidos**.
 
 ### 09.1 Programar la parada intermedia (p. 21)
 
+Para: que el estor se pare a media altura, o en otra posición fija entre arriba y abajo, y poder llevarlo ahí con el mando.
 Condición previa: Finales de carrera programados.
 
 1. (motor) Llevar el motor al punto deseado.
@@ -134,12 +144,14 @@ Condición previa: Finales de carrera programados.
 
 ### 09.2 Ir a la parada intermedia (p. 22)
 
+Para: llevar el estor con el mando a la posición intermedia guardada (media altura).
 Condición previa: Parada intermedia programada.
 
 1. (emisor programado) Mantener «Stop» 2 s desde cualquier posición.
 
 ### 09.3 Borrar la parada intermedia (p. 22)
 
+Para: quitar la posición intermedia guardada: el estor deja de pararse a media altura.
 Condición previa: El motor en la parada intermedia.
 
 1. (emisor programado) Ir a la parada intermedia («Stop» 2 s).
@@ -151,12 +163,14 @@ Es la misma botonera que programarla: cambia la respuesta final (1 movimiento y 
 
 ### 10.1 Copiar un emisor desde otro (p. 23)
 
+Para: que un mando nuevo haga lo mismo que uno que ya funciona: se añade desde el mando ya programado, sin cortar la corriente.
 1. (emisor programado) «P2» 1 s: **1 movimiento y 1 pitido**.
 2. (emisor programado) «P2» 1 s: **1 movimiento y 1 pitido**.
 3. (emisor nuevo) «P2» 1 s: **2 movimientos y 3 pitidos**.
 
 ### 10.2 Eliminar un emisor desde otro (p. 24)
 
+Para: que un mando deje de funcionar (perdido, roto o que ya no se usa) sin tocar los demás. Hace falta otro mando que funcione.
 Condición previa: Al menos 2 emisores programados.
 
 1. (emisor que se mantiene) «P2» 1 s: **1 movimiento y 1 pitido**.
@@ -165,6 +179,7 @@ Condición previa: Al menos 2 emisores programados.
 
 ### 10.3 Eliminar todos los emisores (p. 25)
 
+Para: que ya no funcione ningún mando con el motor, por ejemplo si se ha perdido uno y se quieren dar de alta de nuevo los que quedan.
 Condición previa: Un emisor programado.
 
 1. (emisor programado) «P2» 1 s: **1 movimiento y 1 pitido**.
@@ -173,6 +188,7 @@ Condición previa: Un emisor programado.
 
 ### 10.4 Recuperar la memoria de un motor programado (p. 25)
 
+Para: meter un mando nuevo en un motor ya programado cuando no queda ningún mando que funcione (perdido o roto), sin perder la programación.
 Condición previa: Motor ya programado.
 
 1. (motor) Quitar la corriente 5 s y volver a darla.
@@ -184,6 +200,7 @@ El manual dice «igual que el punto 04», pero las respuestas que da son otras (
 
 ### 11 Activar o desactivar hombre presente (p. 27)
 
+Para: que el motor solo funcione mientras se mantiene pulsado el botón, o que haga el recorrido completo con una pulsación.
 1. (emisor programado) «P2» 1 s: **1 movimiento y 1 pitido**.
 2. (emisor programado) «Subida» 1 s: **1 movimiento y 1 pitido**.
 3. (emisor programado) «Bajada» 1 s: **Activado: 1 movimiento y 1 pitido; desactivado: 2 movimientos y 3 pitidos**.
@@ -192,6 +209,7 @@ La misma botonera activa y desactiva: es un conmutador. La respuesta del último
 
 ### 09.1 Activar o desactivar el cerrojillo (p. 19)
 
+Para: decirle al motor si el estor lleva cerrojillo o no (de fábrica, sin cerrojillo).
 1. (emisor programado) «P2».
 2. (emisor programado) «Subida».
 3. (emisor programado) «Subida»: **Sin cerrojillo: 1 movimiento y 1 pitido; con cerrojillo: 1 movimiento y 3 pitidos**.
@@ -200,6 +218,7 @@ Sin cerrojillo es el valor de fábrica. El manual no da la respuesta de los dos 
 
 ### 09.2 Cambiar el modelo de cerrojillo (p. 19)
 
+Para: decirle al motor si el cerrojillo del estor es automático o manual.
 1. (emisor programado) «P2».
 2. (emisor programado) «Stop».
 3. (emisor programado) «Bajada»: **Cerrojillo automático: 1 movimiento y 1 pitido; manual: 1 movimiento y 3 pitidos**.
@@ -208,6 +227,7 @@ Cerrojillo manual es el valor de fábrica. Respuestas leídas de la ilustración
 
 ### 10.1 Activar o desactivar la detección de obstáculos (p. 20)
 
+Para: que el estor se pare, o no, si encuentra algo al bajar.
 1. (emisor programado) «P2».
 2. (emisor programado) «Bajada».
 3. (emisor programado) «Bajada»: **Desactivada: 1 movimiento y 1 pitido; activada: 1 movimiento y 3 pitidos**.

@@ -52,6 +52,7 @@ Cómo responde el equipo: un **movimiento** (↑↓) es una subida y bajada cort
 
 ### 4 Emparejar un emisor al dar corriente (método 1) (pp. 2 y 6)
 
+Para: dar de alta el primer mando en un receptor nuevo o borrado, para poder manejarlo.
 Condición previa: Receptor recién alimentado.
 
 1. (receptor) Dar corriente: **1 movimiento**.
@@ -59,6 +60,7 @@ Condición previa: Receptor recién alimentado.
 
 ### 4 Emparejar un emisor con el botón P1 (método 2) (p. 3)
 
+Para: dar de alta un mando en el receptor con su botón P1, sin cortar la corriente.
 1. (receptor) Mantener «P1» 2 s: **1 movimiento**.
 2. (receptor) Soltar «P1»: **1 destello del led**.
 3. (emisor nuevo) «Stop» 2 s: **2 movimientos y 3 destellos del led**.
@@ -67,15 +69,18 @@ En cualquier momento, sin cortar la corriente. Sirve también para añadir emiso
 
 ### 5 Invertir el sentido de giro desde el emisor (p. 3)
 
+Para: que el toldo baje al pulsar «Bajada» y suba al pulsar «Subida», si ha quedado al revés (le doy a bajar y sube).
 1. (emisor programado) «Subida» y «Bajada» a la vez 2 s: **1 movimiento**.
 
 ### 5 Invertir el sentido de giro desde el receptor (método 2) (p. 3)
 
+Para: que el toldo baje al pulsar «Bajada» y suba al pulsar «Subida», si ha quedado al revés (le doy a bajar y sube).
 1. (receptor) Mantener «P1» unos 10 s: **3 movimientos durante ese tiempo**.
 2. (receptor) Soltar «P1»: **3 destellos del led**.
 
 ### 6 Copiar un emisor (p. 3)
 
+Para: que un mando nuevo haga lo mismo que uno que ya funciona: se añade desde el mando ya programado, sin cortar la corriente.
 1. (emisor programado) «P2» de a: **1 movimiento y 1 destello del led**.
 2. (emisor programado) «P2» de a: **1 movimiento y 1 destello del led**.
 3. (emisor nuevo) «P2» de b: **2 movimientos y 3 destellos del led**.
@@ -84,6 +89,7 @@ La respuesta es con el led del receptor en vez de pitidos.
 
 ### 7 Programar la parada intermedia (p. 3)
 
+Para: que el toldo se pare a media altura, o en otra posición fija entre arriba y abajo, y poder llevarlo ahí con el mando.
 Condición previa: Finales mecánicos regulados, un emisor emparejado y dos ciclos completos de subida y bajada sin parar.
 
 1. (receptor) Llevar el motor a la posición deseada.
@@ -93,18 +99,21 @@ Condición previa: Finales mecánicos regulados, un emisor emparejado y dos cicl
 
 ### 7 Eliminar la parada intermedia (p. 4)
 
+Para: quitar la posición intermedia guardada: el toldo deja de pararse a media altura.
 1. (emisor programado) «P2»: **1 movimiento y 1 destello del led**.
 2. (emisor programado) «Stop»: **1 movimiento y 1 destello del led**.
 3. (emisor programado) «Stop»: **1 movimiento y 1 destello del led**.
 
 ### 8 Eliminar los límites memorizados (p. 4)
 
+Para: borrar dónde se para el toldo arriba y abajo, para volver a ajustarlo si no se para donde debe.
 1. (emisor programado) «P2»: **1 movimiento y 1 destello del led**.
 2. (emisor programado) «Bajada»: **1 movimiento y 1 destello del led**.
 3. (emisor programado) «P2»: **2 movimientos y 3 destellos del led**.
 
 ### 9 Eliminar un emisor (p. 4)
 
+Para: que un mando deje de funcionar (perdido, roto o que ya no se usa) sin tocar los demás.
 1. (emisor que se mantiene) «P2» de a: **1 movimiento y 1 destello del led**.
 2. (emisor que se mantiene) «P2» de a: **1 movimiento y 1 destello del led**.
 3. (emisor que se elimina) «P2» de b: **2 movimientos y 3 destellos del led**.
@@ -113,12 +122,14 @@ La respuesta es con el led del receptor en vez de pitidos.
 
 ### 10 Eliminar todos los emisores (p. 4)
 
+Para: que ya no funcione ningún mando con el motor, por ejemplo si se ha perdido uno y se quieren dar de alta de nuevo los que quedan.
 1. (emisor programado) «P2»: **1 movimiento y 1 destello del led**.
 2. (emisor programado) «Stop»: **1 movimiento y 1 destello del led**.
 3. (emisor programado) «P2»: **2 movimientos y 3 destellos del led**.
 
 ### 11 Reset del receptor desde el botón (método 2) (p. 4)
 
+Para: dejar el receptor como recién salido de fábrica, sin ningún mando, para volver a programarlo desde cero.
 1. (receptor) Mantener «P1» unos 14 s: **4 movimientos durante ese tiempo**.
 2. (receptor) Soltar «P1»: **4 destellos del led**.
 
@@ -126,6 +137,7 @@ Método 1: eliminar todos los emisores (10) y eliminar los límites memorizados 
 
 ### 12 Modo impulsos o continuo (p. 4)
 
+Para: elegir si el motor se mueve a pasos mientras se pulsa el mando (impulsos) o hace el recorrido completo con una pulsación (continuo).
 Condición previa: Posiciones superior e inferior memorizadas (dos ciclos completos).
 
 1. (emisor programado) «P2»: **1 movimiento y 1 destello del led**.
@@ -134,6 +146,7 @@ Condición previa: Posiciones superior e inferior memorizadas (dos ciclos comple
 
 ### 13 Modo del pulsador o interruptor externo (p. 5)
 
+Para: elegir cómo mueve el motor un pulsador o interruptor de pared conectado al receptor, por ejemplo que solo se mueva mientras se tiene apretado.
 1. (emisor programado) «P2»: **1 movimiento y 1 destello del led**.
 2. (emisor programado) «P2»: **1 movimiento y 1 destello del led**.
 3. (emisor programado) «Stop», repetir la secuencia hasta la respuesta del modo: **Doble: 1 y 1; interruptor: 2 y 2; triple: 3 y 3; simple: 4 y 4 (movimientos y destellos)**.
