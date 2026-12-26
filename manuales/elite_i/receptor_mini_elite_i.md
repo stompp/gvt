@@ -80,7 +80,7 @@ Para: que el toldo baje al pulsar «Bajada» y suba al pulsar «Subida», si ha 
 
 ### 6 Copiar un emisor (p. 3)
 
-Para: que un mando nuevo haga lo mismo que uno que ya funciona: se añade desde el mando ya programado, sin cortar la corriente.
+Para: que otro mando haga lo mismo que uno que ya mueve el toldo: el mando nuevo se añade desde el que ya está programado, sin cortar la corriente.
 1. (emisor programado) «P2» de a: **1 movimiento y 1 destello del led**.
 2. (emisor programado) «P2» de a: **1 movimiento y 1 destello del led**.
 3. (emisor nuevo) «P2» de b: **2 movimientos y 3 destellos del led**.

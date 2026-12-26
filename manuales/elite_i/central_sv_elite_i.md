@@ -45,6 +45,8 @@ Conexionado: 1, azul, neutro; 2, marrón, fase.
 
 ## 05 Regulación de los sensores de sol y viento
 
+Para: elegir con cuánta luz de sol (kLUX) baja el toldo y con cuánto viento o aire (km/h) se recoge; se cambia girando los potenciómetros de la central.
+
 Se regula con los potenciómetros (05, p. 8):
 
 | Posición | Sol | Viento |

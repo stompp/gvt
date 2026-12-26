@@ -126,7 +126,7 @@ Para: cambiar hasta dónde baja la persiana cuando no se para donde debe.
 
 ### 09.2.a Añadir un emisor o canal (método 1) (p. 9)
 
-Para: que un mando nuevo haga lo mismo que uno que ya funciona: se añade desde el mando ya programado, sin cortar la corriente.
+Para: que otro mando haga lo mismo que uno que ya mueve el toldo: el mando nuevo se añade desde el que ya está programado, sin cortar la corriente.
 Condición previa: Posiciones finales establecidas.
 
 1. (emisor programado) «P2» de a: **1 movimiento (arriba y abajo)**.

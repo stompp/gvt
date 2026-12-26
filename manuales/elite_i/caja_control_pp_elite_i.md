@@ -52,7 +52,7 @@ Para: dar de alta el primer mando en un equipo nuevo o borrado, para poder manej
 
 ### 07.1 Copiar un emisor desde otro (p. 12)
 
-Para: que un mando nuevo haga lo mismo que uno que ya funciona: se añade desde el mando ya programado, sin cortar la corriente.
+Para: que otro mando haga lo mismo que uno que ya mueve el toldo: el mando nuevo se añade desde el que ya está programado, sin cortar la corriente.
 1. (emisor programado) «P2» 1 s: **1 parpadeo del led**.
 2. (emisor programado) «P2» 1 s: **1 parpadeo del led**.
 3. (emisor nuevo) «P2» 1 s: **2 parpadeos del led**.

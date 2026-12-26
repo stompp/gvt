@@ -18,6 +18,8 @@ Emisor 1 canal Elite-i, emisor 15 canales Elite-i, emisor pared 1 canal Elite-i,
 
 ## Conexiones (p. 6)
 
+Los cables del motor: el amarillo-verde es la tierra, el azul es el neutro y el marrón es la fase.
+
 | Hilo | Color |
 | --- | --- |
 | 1 | Amarillo (amarillo-verde): tierra |
@@ -119,7 +121,7 @@ Es la misma botonera que programarla: cambia la respuesta final (1 movimiento y 
 
 ### 08.1 Copiar un emisor desde otro (p. 18)
 
-Para: que un mando nuevo haga lo mismo que uno que ya funciona: se añade desde el mando ya programado, sin cortar la corriente.
+Para: que otro mando haga lo mismo que uno que ya mueve el toldo: el mando nuevo se añade desde el que ya está programado, sin cortar la corriente.
 1. (emisor programado) «P2» 1 s: **1 movimiento y 1 pitido**.
 2. (emisor programado) «P2» 1 s: **1 movimiento y 1 pitido**.
 3. (emisor nuevo) «P2» 1 s: **2 movimientos y 3 pitidos**.
